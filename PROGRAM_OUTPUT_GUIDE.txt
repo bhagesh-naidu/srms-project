@@ -1,0 +1,211 @@
+================================================================================
+ADVANCED STUDENT MANAGEMENT SYSTEM - PROGRAM OUTPUT GUIDE
+================================================================================
+
+STEP 1: LOGIN SCREEN
+--------------------
+====== LOGIN ======
+Username: admin
+Password: ******* (masked input)
+
+Login Successful! Welcome, admin (ADMIN)
+
+Press Enter to continue...
+
+
+STEP 2: ADMIN MENU
+------------------
+===== ADMIN MENU ======
+Logged in as: admin (ADMIN)
+
+1.  Add Student
+2.  Display Students
+3.  Search Student
+4.  Update Student
+5.  Delete Student
+6.  View Report Card (By Roll)
+7.  Class Analytics
+8.  Sort & Display Students
+9.  Backup Student Data
+10. Restore Student Data
+11. Logout
+
+Enter Choice: 1
+
+
+STEP 3: ADD STUDENT
+-------------------
+=== Add New Student ===
+Enter Roll Number: 101
+Enter Name (no spaces): John
+Enter Marks in Maths: 85
+Enter Marks in Physics: 90
+Enter Marks in Chemistry: 88
+
+Student Added Successfully!
+
+Press Enter to continue...
+
+
+STEP 4: DISPLAY STUDENTS
+------------------------
+=== Student Records ===
+
+Roll   Name                 Maths      Physics    Chemistry  Total   Percent    Grade
+--------------------------------------------------------------------------
+101    John                 85.0       90.0       88.0       263.0  87.67      B
+
+Total students: 1
+
+Press Enter to continue...
+
+
+STEP 5: VIEW REPORT CARD
+------------------------
+=== View Report Card ===
+Enter Roll Number: 101
+
+===== REPORT CARD =====
+Roll No   : 101
+Name      : John
+Maths     : 85.00
+Physics   : 90.00
+Chemistry : 88.00
+----------------------------
+Total     : 263.00
+Percentage: 87.67
+Grade     : B
+----------------------------
+
+Press Enter to continue...
+
+
+STEP 6: CLASS ANALYTICS
+-----------------------
+=== Class Analytics ===
+Total Students       : 1
+Average Percentage   : 87.67
+Highest Percentage   : 87.67
+Lowest Percentage    : 87.67
+Pass Count           : 1
+Pass Percentage      : 100.00%
+
+Press Enter to continue...
+
+
+STEP 7: SORT STUDENTS
+---------------------
+=== Sort & Display Students ===
+1. Sort by Roll Number (Ascending)
+2. Sort by Percentage (Descending)
+Enter choice: 2
+
+Sorted by Percentage (Descending).
+
+Roll   Name                 Maths      Physics    Chemistry  Total   Percent    Grade
+--------------------------------------------------------------------------
+101    John                 85.0       90.0       88.0       263.0  87.67      B
+
+Total students: 1
+
+Press Enter to continue...
+
+
+STEP 8: SEARCH STUDENT
+----------------------
+=== Search Student ===
+Enter Roll Number to Search: 101
+
+Record Found:
+Roll   Name                 Maths      Physics    Chemistry  Total   Percent    Grade
+--------------------------------------------------------------------------
+101    John                 85.0       90.0       88.0       263.0  87.67      B
+
+Press Enter to continue...
+
+
+STEP 9: UPDATE STUDENT
+----------------------
+=== Update Student ===
+Enter Roll Number to Update: 101
+
+Current Record:
+Roll   Name                 Maths      Physics    Chemistry  Total   Percent    Grade
+--------------------------------------------------------------------------
+101    John                 85.0       90.0       88.0       263.0  87.67      B
+
+Enter New Name (no spaces): John_Updated
+Enter New Marks in Maths: 92
+Enter New Marks in Physics: 95
+Enter New Marks in Chemistry: 89
+
+Record Updated Successfully!
+
+Press Enter to continue...
+
+
+STEP 10: BACKUP DATA
+--------------------
+=== Backup Student Data ===
+Backup created successfully in file: student_backup.dat
+
+Press Enter to continue...
+
+
+STEP 11: DELETE STUDENT
+-----------------------
+=== Delete Student ===
+Enter Roll Number to Delete: 101
+
+Record Deleted Successfully!
+
+Press Enter to continue...
+
+
+STEP 12: RESTORE DATA
+---------------------
+=== Restore Student Data ===
+Student data restored successfully from backup.
+
+Press Enter to continue...
+
+
+STEP 13: LOGOUT
+---------------
+===== ADMIN MENU ======
+...
+11. Logout
+
+Enter Choice: 11
+Logging out...
+
+Press Enter to continue...
+
+Access Denied. Exiting...
+
+================================================================================
+FEATURES DEMONSTRATED:
+================================================================================
+✓ Login with role-based access (ADMIN, USER, STAFF, GUEST)
+✓ Password masking (no plain text on screen)
+✓ Add new student records
+✓ Display all students with pagination
+✓ Search student by roll number
+✓ Update student information
+✓ Delete student record
+✓ View detailed report card
+✓ Class analytics (average, highest, lowest, pass %)
+✓ Sort by roll number or percentage
+✓ Backup student data
+✓ Restore from backup
+✓ Color-coded output (Green=success, Red=error, Yellow=info, Cyan=headers)
+
+================================================================================
+ROLE-BASED FEATURES:
+================================================================================
+ADMIN:      All features available (Add, Edit, Delete, Backup, Restore)
+USER:       View-only access (Display, Search, Report Card)
+STAFF:      Moderate access (Display, Search, Update, Report Card, Analytics)
+GUEST:      Limited access (Display only)
+
+================================================================================
