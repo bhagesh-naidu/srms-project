@@ -1,0 +1,196 @@
+﻿Diagnose log at 2025-12-05T16:19:29Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26200)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\bhage
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=BHAGESH
+GIT_TRACE2_PARENT_SID=dc00cc2d-9284-417a-b52d-6be6147443ea
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+OneDrive=C:\Users\bhage\OneDrive
+PYTHON_BASIC_REPL=1
+BUNDLED_DEBUGPY_PATH=c:\Users\bhage\.vscode\extensions\ms-python.debugpy-2025.16.0-win32-x64\bundled\libs\debugpy
+RegionCode=APJ
+PYDEVD_DISABLE_FILE_VALIDATION=1
+TMP=C:\Users\bhage\AppData\Local\Temp
+PROCESSOR_REVISION=7401
+EFC_6748_1262719628=1
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.CPL
+USERNAME=bhage
+EFC_6748_3789132940=1
+GIT_ASKPASS=c:\VS CODE\Microsoft VS Code\resources\app\extensions\git\dist\askpass.sh
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+TEMP=C:\Users\bhage\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\bhage\AppData\Local
+MSYSTEM=MINGW64
+SESSIONNAME=Console
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+VBOX_HWVIRTEX_IGNORE_SVM_IN_USE=1
+PYTHONSTARTUP=c:\Users\bhage\AppData\Roaming\Code\User\workspaceStorage\de07e6c6c13ec03fe60ee378d49b89c9\ms-python.python\pythonrc.py
+USERDOMAIN=BHAGESH
+platformcode=M7
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\bhage\bin;c:\Users\bhage\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\bhage\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps;C:\Program Files\HP\OMEN-Broadcast\Common;C:\MinGW\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\bhage\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\bhage\AppData\Local\Programs\Python\Python313\;C:\Users\bhage\AppData\Local\Microsoft\WindowsApps;C:\VS CODE\Microsoft VS Code\bin;C:\Users\bhage\AppData\Roaming\npm;C:\Users\bhage\AppData\Local\Microsoft\WinGet\Packages\LiveKit.LiveKitCLI_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\bhage\AppData\Local\Programs\Ollama;c:\Users\bhage\.vscode\extensions\ms-python.debugpy-2025.16.0-win32-x64\bundled\scripts\noConfigScripts
+TERM_PROGRAM=vscode
+PROCESSOR_LEVEL=25
+PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD
+TMPDIR=C:\Users\bhage\AppData\Local\Temp
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+VSCODE_GIT_ASKPASS_NODE=C:\VS CODE\Microsoft VS Code\Code.exe
+TERM_PROGRAM_VERSION=1.106.3
+VSCODE_GIT_ASKPASS_MAIN=c:\VS CODE\Microsoft VS Code\resources\app\extensions\git\dist\askpass-main.js
+ProgramFiles(x86)=C:\Program Files (x86)
+PUBLIC=C:\Users\Public
+NUMBER_OF_PROCESSORS=16
+FPS_BROWSER_USER_PROFILE_STRING=Default
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+__PSLockDownPolicy=0
+VSCODE_DEBUGPY_ADAPTER_ENDPOINTS=c:\Users\bhage\.vscode\extensions\ms-python.debugpy-2025.16.0-win32-x64\.noConfigDebugAdapterEndpoints\endpoint-6318c7bcbc3c733b.txt
+VSCODE_GIT_IPC_HANDLE=\\.\pipe\vscode-git-ee99db16c7-sock
+CHROME_CRASHPAD_PIPE_NAME=\\.\pipe\crashpad_22856_AFCEBKODTGXLWGLG
+PLINK_PROTOCOL=ssh
+ProgramData=C:\ProgramData
+ProgramW6432=C:\Program Files
+GIT_PAGER=cat
+ProgramFiles=C:\Program Files (x86)
+OnlineServices=Online Services
+AMDRMSDKPATH=C:\Program Files\AMD\RyzenMasterSDK\
+SystemRoot=C:\WINDOWS
+ORIGINAL_XDG_CURRENT_DESKTOP=undefined
+HOME=C:\Users\bhage
+CommonProgramW6432=C:\Program Files\Common Files
+EFC_6748_2775293581=1
+LOGONSERVER=\\BHAGESH
+USERPROFILE=C:\Users\bhage
+COLORTERM=truecolor
+USERDOMAIN_ROAMINGPROFILE=BHAGESH
+TERM=xterm-256color
+APPDATA=C:\Users\bhage\AppData\Roaming
+HOMEDRIVE=C:
+EFC_6748_1592913036=1
+PSModulePath=C:\Users\bhage\OneDrive\Desktop\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules
+VSCODE_INJECTION=1
+EFC_6748_2283032206=1
+PROCESSOR_ARCHITEW6432=AMD64
+FPS_BROWSER_APP_PROFILE_STRING=Internet Explorer
+PROCESSOR_ARCHITECTURE=x86
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+SystemDrive=C:
+windir=C:\WINDOWS
+LANG=en_US.UTF-8
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\bhage\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\bhage\AppData\Local\Temp\46e84abf8d944a4289260fa1'... OK
+Reading from temporary file 'C:\Users\bhage\AppData\Local\Temp\46e84abf8d944a4289260fa1'... OK
+Deleting temporary file 'C:\Users\bhage\AppData\Local\Temp\46e84abf8d944a4289260fa1'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\bhage
+UserDataDirectoryPath: C:\Users\bhage\.gcm
+GetCurrentDirectory(): C:\codes\srms ccc project
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:51611/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.51.0.windows.1'
+Locating current repository...Git repository at 'C:/codes/srms ccc project/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/bhage/.gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Users/bhage/.gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Users/bhage/.gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Users/bhage/.gitconfig	filter.lfs.required=true
+file:C:/Users/bhage/.gitconfig	user.name=bhagesh-naidu
+file:C:/Users/bhage/.gitconfig	user.email=bhagesh_thupakula@srmap.edu.in
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://github.com/bhagesh-naidu/srms-project.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\bhage\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\bhage\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+

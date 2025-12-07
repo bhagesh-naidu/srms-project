@@ -49,6 +49,7 @@ const char *subjectNames[SUBJECT_COUNT] = {
 /* ---------- PLATFORM SPECIFIC (getch) --------- */
 #ifdef _WIN32
 #include <conio.h>
+#include <io.h>
 #else
 #include <termios.h>
 #include <unistd.h>
